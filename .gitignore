@@ -1,0 +1,9 @@
+.env
+env
+.venv
+venv
+.vscode
+*.duckdb
+*.duckdb.wal
+__pycache__
+.DS_Store
